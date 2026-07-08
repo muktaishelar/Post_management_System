@@ -7,7 +7,7 @@ import PostView from "./Pages/PostView";
 
 export default function AppRoutes() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Post_management_System">
       <Routes>
         <Route path="/" element={<PostList />} />
         <Route path="/posts/new" element={<PostCreate />} />
